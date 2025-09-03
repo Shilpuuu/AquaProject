@@ -1,0 +1,22 @@
+[
+    {
+        "_id": "998e0b1f-ff3c-4865-8269-574ffde80451",
+        "original_image": "Screenshot_2025-02-12_085546.png",
+        "enhanced_image": "enhanced_Screenshot_2025-02-12_085546.png",
+        "water_type": "coastal_water",
+        "metrics": {
+            "psnr": 32.09997732672284,
+            "ssim": 0.9601654815730566
+        }
+    },
+    {
+        "_id": "35ec513d-44a4-4925-a3df-b3af6d6f3e75",
+        "original_image": "ex2.jpg",
+        "enhanced_image": "enhanced_ex2.jpg",
+        "water_type": "turbid_water",
+        "metrics": {
+            "psnr": 21.15819175999874,
+            "ssim": 0.7273716509692199
+        }
+    }
+]

@@ -1,0 +1,6 @@
+,Count
+Total Images,100
+Train Images,70
+Validation Images,10
+Test Images,20
+Batch Size,32
